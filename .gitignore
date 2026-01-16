@@ -1,0 +1,8 @@
+.DS_Store
+Pods/
+xcuserdata/
+build/
+Package.resolved
+.swiftpm
+.vscode
+.build

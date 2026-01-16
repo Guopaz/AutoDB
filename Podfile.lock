@@ -1,0 +1,33 @@
+PODS:
+  - AutoTable/AutoDB (0.0.1):
+    - AutoTable/AutoTableMacros
+    - GRDB.swift/SQLCipher
+  - AutoTable/AutoTableMacros (0.0.1)
+  - GRDB.swift/SQLCipher (6.24.1):
+    - SQLCipher (>= 3.4.2)
+  - SQLCipher (4.10.0):
+    - SQLCipher/standard (= 4.10.0)
+  - SQLCipher/common (4.10.0)
+  - SQLCipher/standard (4.10.0):
+    - SQLCipher/common
+
+DEPENDENCIES:
+  - AutoTable/AutoDB (from `./`)
+
+SPEC REPOS:
+  trunk:
+    - GRDB.swift
+    - SQLCipher
+
+EXTERNAL SOURCES:
+  AutoTable:
+    :path: "./"
+
+SPEC CHECKSUMS:
+  AutoTable: b54bb8b4664cbc2c8002524e6be0dadb6e530229
+  GRDB.swift: 136dcb5d8dddca50aae3ba7d77475f79e7232cd8
+  SQLCipher: eb79c64049cb002b4e9fcb30edb7979bf4706dfc
+
+PODFILE CHECKSUM: eb48f0b1296b73e1c91baca07d2a2db9d7b9590d
+
+COCOAPODS: 1.16.2
